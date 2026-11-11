@@ -24,7 +24,11 @@ function ThemeToggle() {
       onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
       aria-label="Toggle dark mode"
     >
-      {theme === 'dark' ? '☀' : '☾'}
+     <img
+    src={theme === 'dark' ? '/light.png' : '/dark.png'}
+    alt={theme === 'dark' ? 'Light mode' : 'Dark mode'}
+    className="theme-icon"
+  />
     </button>
   );
 }
