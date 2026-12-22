@@ -12,7 +12,7 @@ function About() {
 
         </div>
         <p className="about-text">
-          ❖ Francis Bonnefoy <br/>
+          ❖ Agnus Thomas <br/>
           ❖ Dallas, Texas<br/>
           ❖ Graduate student studying Computer Science at University of Texas at Dallas<br/>
           ❖ Specializes in Data Science, aims for Fullstack<br/>
